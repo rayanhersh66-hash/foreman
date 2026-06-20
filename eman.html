@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دیاری بۆ خوشکە شێرەکەم</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0b010d;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            color: white;
+            text-align: center;
+        }
+
+        /* کانتینەری سەرەکی دڵەکە */
+        .heart-container {
+            position: relative;
+            width: 500px;
+            height: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: pulse 1.5s infinite alternate ease-in-out;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(0.9); }
+            100% { transform: scale(1.05); }
+        }
+
+        /* ڕێکخستنی بنەڕەتی وشەکان */
+        .heart-container span {
+            position: absolute;
+            font-weight: bold;
+            font-size: 13px;
+            white-space: nowrap;
+            text-shadow: 0 0 8px rgba(255, 20, 147, 0.9);
+            transform: translate(-50%, -50%);
+            animation: fadeIn 2s ease-in-out forwards;
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: translate(-50%, -50%) scale(0.5); }
+            100% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+        }
+
+        /* دابەشکردنی ماتماتیکی وشەکان لەسەر شێوەی دڵ بە بەکارهێنانی تایبەتمەندی تریگرۆنۆمێتری CSS (بەبێ جاڤاسکریت) */
+        /* هەر بەشێک لەم هێڵانە گۆشەیەکی جیاوازی دڵەکە پڕ دەکەنەوە */
+        .w1  { top: calc(50% - 140px); left: calc(50% + 150px); color: #ff0066; }
+        .w2  { top: calc(50% - 170px); left: calc(50% + 110px); color: #ff66cc; }
+        .w3  { top: calc(50% - 180px); left: calc(50% + 60px);  color: #ffb3d9; }
+        .w4  { top: calc(50% - 170px); left: calc(50% + 10px);  color: #ff0066; }
+        .w5  { top: calc(50% - 140px); left: calc(50% - 30px);  color: #ff66cc; }
+        .w6  { top: calc(50% - 170px); left: calc(50% - 70px);  color: #ffb3d9; }
+        .w7  { top: calc(50% - 180px); left: calc(50% - 120px); color: #ff0066; }
+        .w8  { top: calc(50% - 170px); left: calc(50% - 160px); color: #ff66cc; }
+        .w9  { top: calc(50% - 130px); left: calc(50% - 190px); color: #ffb3d9; }
+        .w10 { top: calc(50% - 80px);  left: calc(50% - 210px); color: #ff0066; }
+        .w11 { top: calc(50% - 20px);  left: calc(50% - 220px); color: #ff66cc; }
+        .w12 { top: calc(50% + 40px);  left: calc(50% - 200px); color: #ffb3d9; }
+        .w13 { top: calc(50% + 100px); left: calc(50% - 160px); color: #ff0066; }
+        .w14 { top: calc(50% + 150px); left: calc(50% - 110px); color: #ff66cc; }
+        .w15 { top: calc(50% + 190px); left: calc(50% - 50px);  color: #ffb3d9; }
+        .w16 { top: calc(50% + 210px); left: calc(50% + 0px);   color: #ffffff; font-size: 15px !important; }
+        .w17 { top: calc(50% + 190px); left: calc(50% + 50px);  color: #ff0066; }
+        .w18 { top: calc(50% + 150px); left: calc(50% + 110px); color: #ff66cc; }
+        .w19 { top: calc(50% + 100px); left: calc(50% + 160px); color: #ffb3d9; }
+        .w20 { top: calc(50% + 40px);  left: calc(50% + 200px); color: #ff0066; }
+        .w21 { top: calc(50% - 20px);  left: calc(50% + 220px); color: #ff66cc; }
+        .w22 { top: calc(50% - 80px);  left: calc(50% + 210px); color: #ffb3d9; }
+
+        /* ناوەوەی دڵەکە بۆ چڕکردنەوە و ڕوونکردنی شێوەکە */
+        .n1 { top: 40%; left: 30%; color: #ff66cc; }
+        .n2 { top: 35%; left: 40%; color: #ff3399; }
+        .n3 { top: 35%; left: 60%; color: #ff0066; }
+        .n4 { top: 40%; left: 70%; color: #ff66cc; }
+        .n5 { top: 50%; left: 25%; color: #ffb3d9; }
+        .n6 { top: 50%; left: 75%; color: #ff3399; }
+        .n7 { top: 60%; left: 35%; color: #ff0066; }
+        .
+        n8 { top: 60%; left: 65%; color: #ff66cc; }
+        .n9 { top: 70%; left: 42%; color: #ffb3d9; }
+        .n10 { top: 70%; left: 58%; color: #ff3399; }
+
+        /* تێکستە گەورەکانی ناوەڕاستی دڵەکە */
+        .center-text1 { top: 45%; left: 50%; font-size: 22px !important; color: #ffffff !important; font-weight: 900; text-shadow: 0 0 15px #ff00ff; }
+        .center-text2 { top: 53%; left: 50%; font-size: 16px !important; color: #ffb3d9 !important; }
+    </style>
+</head>
+<body>
+
+    <div class="heart-container">
+        <span class="w1">ئیمان گیان</span>
+        <span class="w2">خوشکە تاقانەکەم</span>
+        <span class="w3">پشت و پەنام</span>
+        <span class="w4">گوڵی ماڵێ</span>
+        <span class="w5">روح و گیانم</span>
+        <span class="w6">خۆشمەوێی خوشکم</span>
+        <span class="w7">سەربەرزی من</span>
+        <span class="w8">ئیمانەکەم</span>
+        <span class="w9">تاجی سەرمی</span>
+        <span class="w10">ئازیزی دڵم</span>
+        <span class="w11">خوشکە شیرینەکەم</span>
+        <span class="w12">چراخانی ماڵم</span>
+        <span class="w13">پەپوولە ناسکەکەم</span>
+        <span class="w14">باشترین دیاری خودا</span>
+        <span class="w15">ئیمان گیان</span>
+        <span class="w16">❤️ ژیانم ❤️</span>
+        <span class="w17">خوشکە تاقانەکەم</span>
+        <span class="w18">پشت و پەنام</span>
+        <span class="w19">گوڵی ماڵێ</span>
+        <span class="w20">روح و گیانم</span>
+        <span class="w21">خۆشمەوێی</span>
+        <span class="w22">شانازیت پێوە دەکەم</span>
+
+        <span class="n1">ئیمانەکەم</span>
+        <span class="n2">تاجی سەرمی</span>
+        <span class="n3">ئازیزی دڵم</span>
+        <span class="n4">خوشکە شیرینەکەم</span>
+        <span class="n5">چراخانی ماڵم</span>
+        <span class="n6">پەپوولە ناسکەکەم</span>
+        <span class="n7">باشترین دیاری خودا</span>
+        <span class="n8">باشترین خوشک</span>
+        <span class="n9">سەربەرزی من</span>
+        <span class="n10">روح و گیانم</span>
+
+        <span class="center-text1">✨ ئیمان گیان ✨</span>
+        <span class="center-text2">💖 باشترین خوشکی دنیا 💖</span>
+    </div>
+
+</body>
+</html>
